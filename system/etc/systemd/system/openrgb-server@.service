@@ -1,0 +1,16 @@
+[Unit]
+Description=OpenRGB SDK Server
+Documentation=https://openrgb.org
+After=systemd-modules-load.service coolercontrold.service
+Wants=coolercontrold.service
+
+[Service]
+Type=simple
+User=%I
+Group=i2c
+ExecStart=/usr/bin/openrgb --server --server-host 127.0.0.1 --server-port 6742 --noautoconnect --profile /home/%I/.config/OpenRGB/prof.orp
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+* text=auto
+
+# Force LF for shell scripts even on Windows
+*.sh       text eol=lf
+install.sh text eol=lf
+
+# Force CRLF for Windows-only files (none right now, but documented)
+# *.bat     text eol=crlf
+
+# Binary files (don't touch)
+*.orp      binary
+*.so       binary
+*.png      binary
+*.jpg      binary

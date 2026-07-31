@@ -1,0 +1,49 @@
+{
+  "ui": {
+    "border_primary": "#ffb68f",
+    "border_secondary": "#e6beab",
+    "header_background": "#ffb68f",
+    "header_text": "#532201",
+    "footer_background": "#1a120d",
+    "footer_text": "#d7c2b9",
+    "text_primary": "#f0dfd8",
+    "text_secondary": "#d7c2b9",
+    "text_accent": "#ffb68f",
+    "selection_background": "#ffb68f",
+    "selection_text": "#532201"
+  },
+  "charts": {
+    "network_download": "#ffb68f",
+    "network_upload": "#703714",
+    "network_line": "#e6beab",
+    "cpu_core_low": "#703714",
+    "cpu_core_medium": "#ffb68f",
+    "cpu_core_high": "#cec991",
+    "disk_read": "#ffb68f",
+    "disk_write": "#703714"
+  },
+  "progress_bars": {
+    "memory_low": "#703714",
+    "memory_medium": "#ffb68f",
+    "memory_high": "#cec991",
+    "disk_low": "#703714",
+    "disk_medium": "#ffb68f",
+    "disk_high": "#cec991",
+    "cpu_low": "#703714",
+    "cpu_medium": "#ffb68f",
+    "cpu_high": "#cec991",
+    "progress_background": "#271e19"
+  },
+  "temperature": {
+    "cold": "#703714",
+    "warm": "#ffb68f",
+    "hot": "#cec991",
+    "danger": "#ffb4ab"
+  },
+  "status": {
+    "success": "#22C55E",
+    "warning": "#F59E0B",
+    "error": "#ffb4ab",
+    "info": "#ffb68f"
+  }
+}

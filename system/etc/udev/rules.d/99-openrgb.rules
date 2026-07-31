@@ -1,0 +1,2 @@
+SUBSYSTEM=="i2c-dev", GROUP="i2c", MODE="0660"
+SUBSYSTEM=="hwmon", GROUP="i2c", MODE="0660"

@@ -1,0 +1,13 @@
+[Unit]
+Description=DMS RGB Sync (adapta RGB al accent de Dank Material Shell)
+After=openrgb-server@%i.service
+Wants=openrgb-server@%i.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/dms-rgb-sync.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
